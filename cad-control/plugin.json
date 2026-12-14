@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cad-control",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read and edit drawings in a running AutoCAD session with Control.",
   "author": { "name": "Dmytro Vakulenko" },
   "extensions": {
@@ -10,7 +10,9 @@
       "interface": {
         "displayName": "Control for AutoCAD",
         "shortDescription": "Drive a live AutoCAD session",
-        "category": "Productivity"
+        "category": "Productivity",
+        "logo": "./assets/control-logo.png",
+        "composerIcon": "./assets/control-logo.png"
       }
     }
   }
