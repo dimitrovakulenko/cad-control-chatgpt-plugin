@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "cad-control": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@dmytro-prototypes/cad-control-mcp-server"]
+    }
+  }
+}

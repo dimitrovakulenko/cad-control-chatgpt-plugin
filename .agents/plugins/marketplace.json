@@ -1,0 +1,12 @@
+{
+  "name": "cad-control",
+  "interface": { "displayName": "Control for AutoCAD" },
+  "plugins": [
+    {
+      "name": "cad-control",
+      "source": { "source": "local", "path": "./cad-control" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
